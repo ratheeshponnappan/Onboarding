@@ -1,0 +1,6 @@
+@UserOnboardingApi_HostAddress = http://localhost:5219
+
+GET {{UserOnboardingApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
